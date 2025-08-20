@@ -1,0 +1,7 @@
+# IoT Sensor Data Simulation Requirements
+# This project uses mostly Python standard library modules
+
+# Optional dependencies for enhanced functionality
+matplotlib>=3.5.0  # For data visualization (optional)
+pandas>=1.3.0      # For data analysis (optional)
+numpy>=1.21.0      # For numerical operations (optional)
